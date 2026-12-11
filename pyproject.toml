@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "archaic-yames"
+version = "0.1.0"
+description = "Client for the Archaic Yames Agent Services API — traditional astrology timing for AI agents (free sky + creation charts, premium x402 readings)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+keywords = ["astrology", "ai-agent", "agent-tools", "x402", "timing", "electional-astrology"]
+authors = [{ name = "Archaic Yames" }]
+
+[project.urls]
+Homepage = "https://archaic-yames.uk/agents"
+Repository = "https://github.com/yamesAI/archaic-yames-agent-api"
+
+[tool.setuptools]
+py-modules = ["archaic_yames"]
